@@ -1,6 +1,6 @@
 Welcome to the wiki wiki!
 
-[マルニ木工](http://www.maruni.com/jp/)
+[マルニ木工](http://www.maruni.com/jp/)<br>
 [カリモク](http://www.karimoku.co.jp/)
 [TRUCK](https://truck-furniture.co.jp/)
 [Landscape Products](http://landscape-products.net/)
